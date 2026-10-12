@@ -5,7 +5,7 @@ __pycache__/
 
 private/
 
-notebooks/test.ipynb
+notebooks/
 jobs/
 
 src/models/registry.py
@@ -18,6 +18,13 @@ uri_request
 
 data/annotated/dev_train
 
+ARR/
+
+data/full_candidate_pool.csv.bak_pre_gold_synth.csv
+data/gold_candidate_pool.csv.bak_pre_gold_synth.csv
+
+cache/
+cache/
 output/
 output_coref/
-notebooks/
+scripts/
